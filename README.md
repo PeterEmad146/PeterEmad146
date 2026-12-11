@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=31A8FF&center=true&vCenter=true&width=600&lines=Senior+Electronics+Engineering+Student;Hardware+%26+PCB+Designer;Embedded+Systems+Enthusiast;IoT+Developer)](https://git.io/typing-svg)
 
-🎓 Senior Electronics Engineering student at the **German University in Cairo**. <br>
+Junior Electronics Engineer <br>
 Passionate about bridging the gap between hardware and software.
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat-square&logo=Facebook&logoColor=white)](https://facebook.com/peter.emad.5070) 
