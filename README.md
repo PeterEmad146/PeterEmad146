@@ -2,7 +2,7 @@
 
 # Hi there, I'm Peter! 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=31A8FF&center=true&vCenter=true&width=600&lines=Senior+Electronics+Engineering+Student;Hardware+%26+PCB+Designer;Embedded+Systems+Enthusiast;IoT+Developer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=31A8FF&center=true&vCenter=true&width=600&lines=Junior+Electronics+Engineer;Hardware+%26+PCB+Designer;Embedded+Systems+Enthusiast;IoT+Developer)](https://git.io/typing-svg)
 
 Junior Electronics Engineer <br>
 Passionate about bridging the gap between hardware and software.
